@@ -1,6 +1,6 @@
 # Scrimly — Tournament Management SaaS for Battle Royale Esports
 
-**Live:** [scrimly.xyz](https://scrimly.xyz) &nbsp;·&nbsp; **Stack:** Django · React · PostgreSQL · Redis · Celery · Docker · Supabase Auth
+**Stack:** Django · React · PostgreSQL · Redis · Celery · Docker · Supabase Auth
 
 A full-stack SaaS platform sole-developed over ~4 months. Scrimly handles the full lifecycle of a mobile esports tournament — from org setup and registration to live check-in, scoring, and public leaderboards.
 
