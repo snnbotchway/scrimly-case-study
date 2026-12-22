@@ -134,7 +134,7 @@ The standout feature: organizers upload match screenshots and Scrimly's AI (Qwen
 | **Cache / Queue** | Redis + Celery (async tasks, AI job processing, rate limiting)            |
 | **Auth**          | Supabase JWT with JWKS validation (Discord OAuth for player verification) |
 | **Billing**       | Paddle (subscriptions, webhooks, credit system)                           |
-| **AI**            | Qwen VL via Alibaba Cloud (vision model for screenshot parsing)           |
+| **AI**            | Qwen VL via Hugging Face (vision model for screenshot parsing)           |
 | **Infra**         | Docker Compose, Traefik, self-hosted VPS, Cloudflare R2, Sentry           |
 | **Testing**       | Pytest (1,783 tests), Vitest (126 tests), factory_boy, coverage reporting |
 
@@ -152,4 +152,4 @@ The standout feature: organizers upload match screenshots and Scrimly's AI (Qwen
 
 ---
 
-*Source code is private. Staging demo available — contact me for access.*
+*Source code is private, and Scrimly is no longer running.*
